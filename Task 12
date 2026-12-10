@@ -1,0 +1,12 @@
+#include <math.h>
+
+// повертаємий тип double потрібен, щоб не втрачалася дробова частина результату sqrt(x)
+double func(int x)
+{
+    if (x > 0)
+        return sqrt((double)x);    // явне приведення x до double перед обчисленням кореня
+    else if (x < 0)
+        return (double)x * x;      // приведення до double до множення, щоб уникнути переповнення int
+    else
+        return -1.0;
+}
